@@ -1,0 +1,54 @@
+# ==========================================
+# 1. ARCHIVOS COMPILADOS Y EMPAQUETADOS DE JAVA
+# ==========================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Excepción: permitir librerías locales dentro de lib/ (comenta o borra si no las guardas en el repo)
+!lib/*.jar
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+*.rar
+
+# Carpetas de salida de compilación
+bin/
+build/
+out/
+target/
+classes/
+dist/
+
+# Logs de errores de la JVM
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# 2. EDITORES E IDEs
+# ==========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# Otros IDEs (por si alguien abre el proyecto ahí)
+.metadata/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+nbproject/private/
+
+# ==========================================
+# 3. ARCHIVOS DEL SISTEMA OPERATIVO (WINDOWS)
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
