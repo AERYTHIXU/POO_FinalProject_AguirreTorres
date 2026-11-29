@@ -71,7 +71,7 @@ public class Bill implements Serializable {
     }
 
     public List<BillItem> getItems() {
-        return items;
+        return new ArrayList<>(items);
     }
 
     public LocalDateTime getCreatedAt() {
