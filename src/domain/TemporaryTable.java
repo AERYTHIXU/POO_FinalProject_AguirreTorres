@@ -7,8 +7,8 @@ public class TemporaryTable extends Table {
 
     private String tableNote;
 
-    public TemporaryTable(int numericIdentifier, int seatingCapacity, String tableNote) {
-        super(numericIdentifier, seatingCapacity);
+    public TemporaryTable(int id, int capacity, String tableNote) {
+        super(id, capacity);
         setNote(tableNote);
     }
 

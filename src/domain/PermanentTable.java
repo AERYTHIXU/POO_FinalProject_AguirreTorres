@@ -5,8 +5,8 @@ public class PermanentTable extends Table {
 
     private static final long serialVersionUID = 1L;
 
-    public PermanentTable(int numericIdentifier, int seatingCapacity) {
-        super(numericIdentifier, seatingCapacity);
+    public PermanentTable(int id, int capacity) {
+        super(id, capacity);
     }
 
     @Override
