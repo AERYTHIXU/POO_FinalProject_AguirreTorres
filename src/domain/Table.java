@@ -20,9 +20,9 @@ public abstract class Table implements Serializable {
     private int capacity;
     private TableStatus currentStatus;
 
-    public Table(int numericIdentifier, int seatingCapacity) {
-        setId(numericIdentifier);
-        setCapacity(seatingCapacity);
+    public Table(int numericId, int capacity) {
+        setId(numericId);
+        setCapacity(capacity);
         setStatus(TableStatus.AVAILABLE);
     }
 
@@ -30,23 +30,23 @@ public abstract class Table implements Serializable {
         return id;
     }
 
-    public void setId(int numericIdentifier) {
-        if (numericIdentifier <= 0) {
+    public void setId(int numericId) {
+        if (numericId <= 0) {
             throw new IllegalArgumentException("Table numeric ID must be positive.");
         }
         this.id = IdManager.generateAndRegisterId(
-                numericIdentifier, getPrefix(), this.id, REGISTERED_IDENTIFIERS);
+                numericId, getPrefix(), this.id, REGISTERED_IDENTIFIERS);
     }
 
     public int getCapacity() {
         return capacity;
     }
 
-    public void setCapacity(int seatingCapacity) {
-        if (seatingCapacity <= 0) {
+    public void setCapacity(int capacity) {
+        if (capacity <= 0) {
             throw new IllegalArgumentException("Table capacity must be positive.");
         }
-        this.capacity = seatingCapacity;
+        this.capacity = capacity;
     }
 
     public TableStatus getStatus() {
@@ -64,18 +64,18 @@ public abstract class Table implements Serializable {
         return currentStatus == TableStatus.AVAILABLE;
     }
 
-    public static void unregisterId(String tableIdentifier) {
-        if (tableIdentifier != null) {
-            REGISTERED_IDENTIFIERS.remove(tableIdentifier);
+    public static void unregisterId(String id) {
+        if (id != null) {
+            REGISTERED_IDENTIFIERS.remove(id);
         }
     }
 
     // Ensures a loaded ID is tracked in the static registry after deserialization.
-    public static void registerLoadedId(String tableIdentifier) {
-        if (tableIdentifier != null
-                && !tableIdentifier.isBlank()
-                && !REGISTERED_IDENTIFIERS.contains(tableIdentifier)) {
-            REGISTERED_IDENTIFIERS.add(tableIdentifier);
+    public static void registerLoadedId(String id) {
+        if (id != null
+                && !id.isBlank()
+                && !REGISTERED_IDENTIFIERS.contains(id)) {
+            REGISTERED_IDENTIFIERS.add(id);
         }
     }
 

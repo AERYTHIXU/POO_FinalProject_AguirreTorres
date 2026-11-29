@@ -5,19 +5,19 @@ public class TemporaryTable extends Table {
 
     private static final long serialVersionUID = 1L;
 
-    private String tableNote;
+    private String note;
 
-    public TemporaryTable(int id, int capacity, String tableNote) {
-        super(id, capacity);
-        setNote(tableNote);
+    public TemporaryTable(int numericId, int capacity, String note) {
+        super(numericId, capacity);
+        setNote(note);
     }
 
     public String getNote() {
-        return tableNote;
+        return note;
     }
 
-    public void setNote(String tableNote) {
-        this.tableNote = (tableNote == null) ? "" : tableNote.trim();
+    public void setNote(String note) {
+        this.note = (note == null) ? "" : note.trim();
     }
 
     @Override
@@ -32,7 +32,7 @@ public class TemporaryTable extends Table {
 
     @Override
     public String getTableDetails() {
-        String noteDisplay = tableNote.isEmpty() ? "Sin nota" : tableNote;
+        String noteDisplay = note.isEmpty() ? "Sin nota" : note;
         return getId() + " [Temporal] | Capacidad: " + getCapacity()
                 + " | Estado: " + getStatus() + " | Nota: " + noteDisplay;
     }
