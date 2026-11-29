@@ -30,8 +30,11 @@ public abstract class MenuItem implements Serializable {
     }
 
     public void setId(int numericId) {
+        if (numericId <= 0) {
+            throw new IllegalArgumentException("Menu item numeric ID must be positive.");
+        }
         this.id = IdManager.generateAndRegisterId(
-                numericId, getPrefix(), this.id, REGISTERED_IDENTIFIERS);
+            numericId, getPrefix(), this.id, REGISTERED_IDENTIFIERS);
     }
 
     public String getName() {
