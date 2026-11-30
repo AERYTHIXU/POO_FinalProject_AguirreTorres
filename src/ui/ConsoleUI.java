@@ -226,6 +226,7 @@ public class ConsoleUI {
                         Table table = restaurant.createPermanentTable(nextTableNumber, capacity);
                         autoSaveAndExport();
                         IO.println("Creada: " + table.getTableDetails());
+                        
                         break;
                     }
                     case "2": {
