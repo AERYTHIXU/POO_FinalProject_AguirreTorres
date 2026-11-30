@@ -4,6 +4,7 @@ package domain;
 public class TemporaryTable extends Table {
 
     private static final long serialVersionUID = 1L;
+    public static final String PREFIX = "T_TAB";
 
     private String note;
 
@@ -22,7 +23,7 @@ public class TemporaryTable extends Table {
 
     @Override
     public String getPrefix() {
-        return "T_TAB";
+        return PREFIX;
     }
 
     @Override

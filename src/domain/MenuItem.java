@@ -100,7 +100,7 @@ public abstract class MenuItem implements Serializable {
         }
     }
 
-    protected abstract String getPrefix();
+    protected  abstract String getPrefix();
 
     public abstract String getItemDetails();
 }

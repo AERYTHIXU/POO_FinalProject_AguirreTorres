@@ -4,7 +4,7 @@ package domain;
 public class BeverageItem extends MenuItem {
 
     private static final long serialVersionUID = 1L;
-    private static final String PREFIX = "BI";
+    public static final String PREFIX = "BI";
 
     private boolean alcoholic;
     private double volumeMl;

@@ -1,0 +1,4 @@
+id,type,name,description,price,available,alcoholic,volume_ml
+FI001,FOOD,1,1,1.0,true,false,0.0
+BI001,BEVERAGE,1,1,1.0,true,true,345.0
+FI002,FOOD,1,1,1.0,true,false,0.0

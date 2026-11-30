@@ -4,6 +4,7 @@ package domain;
 public class PermanentTable extends Table {
 
     private static final long serialVersionUID = 1L;
+    public static final String PREFIX = "P_TAB";
 
     public PermanentTable(int numericId, int capacity) {
         super(numericId, capacity);
@@ -11,7 +12,7 @@ public class PermanentTable extends Table {
 
     @Override
     public String getPrefix() {
-        return "P_TAB";
+        return PREFIX;
     }
 
     @Override
